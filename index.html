@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shorten a link</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <main class="card">
+    <h1>Shorten a link</h1>
+    <p class="lead">Paste a long URL and get a short one you can share.</p>
+
+    <div class="row">
+      <input type="text" id="urlinput" placeholder="https://example.com/a/very/long/link" autocomplete="off" autofocus>
+      <button id="shortenBtn" type="button">Shorten link</button>
+    </div>
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <section id="result" class="result" hidden>
+      <label for="shortOutput">Your short link</label>
+      <div class="row">
+        <input type="text" id="shortOutput" readonly>
+        <button id="copyBtn" type="button" class="secondary">Copy</button>
+      </div>
+      <a id="openLink" href="#" target="_blank" rel="noopener">Open short link</a>
+    </section>
+
+    <p id="status" class="status" hidden></p>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
