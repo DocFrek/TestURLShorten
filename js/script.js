@@ -1,6 +1,6 @@
 const SUPABASE_URL = "https://dxdlvurvkesuywvusspw.supabase.co";       // e.g. "https://abcdxyz.supabase.co"
 const SUPABASE_ANON_KEY = "sb_publishable_nPiiVSZk_L99FlF1uyADJQ_1YtcSXEK";  // your anon public key
-const SITE_URL = "https://docfrek.github.io/TestURLShorten"; // e.g. "https://random-name.netlify.app/" third party hoster
+const SITE_URL = "https://docfrek.github.io/TestURLShorten/"; // e.g. "https://random-name.netlify.app/" third party hoster
 
 const db = (SUPABASE_URL && SUPABASE_ANON_KEY && window.supabase)
   ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY)
